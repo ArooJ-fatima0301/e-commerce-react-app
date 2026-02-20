@@ -1,19 +1,34 @@
-## Responsive E-Commerce Web Application
+# E-Commerce Website (React)
 
-### Technologies
-- React.js
-- JavaScript (ES6)
-- Bootstrap
-- React Router DOM
+A full-featured E-Commerce website built using **React.js**.  
+This project includes product browsing, cart management, authentication pages, checkout flow, and an admin dashboard.
 
-### Pages
-- Home
-- Products
-- Cart
-- Checkout
-- Login / Signup
+##  Features
+
+###  User Features
+- Home page with featured products
+- Browse products
+- Product details page
+- Add to cart functionality
+- Cart page with quantity update
+- Checkout page
+- User Signup & Login
+- Forgot Password page
+
+### Admin Features
 - Admin Dashboard
+- Product statistics (static)
+- Order & user overview
 
-### Run Project
-npm install  
-npm start
+
+## Technologies Used
+
+- React.js
+- React Router DOM
+- Bootstrap / React-Bootstrap
+- JavaScript (ES6)
+- HTML5
+- CSS3
+
+
+## 📂 Project Structure
