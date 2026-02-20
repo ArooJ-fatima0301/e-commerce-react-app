@@ -29,6 +29,3 @@ This project includes product browsing, cart management, authentication pages, c
 - JavaScript (ES6)
 - HTML5
 - CSS3
-
-
-## 📂 Project Structure
